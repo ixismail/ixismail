@@ -66,7 +66,7 @@
   <a href="https://github.com/ixismail/nukeport">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/repo-3-dark.svg">
-      <img src="assets/repo-3-light.svg" width="410" alt="nukeport: A cross-platform CLI tool built purely in Go to instantly identify and gracefully terminate processes causing EADDRINUSE errors on Windows, Mac, and Linux.">
+      <img src="assets/repo-3-light.svg" width="410" alt="nukeport: A cross-platform Go CLI that frees a busy port: it finds the process listening on it and stops it, gently first and by force only if it won't exit. Fixes EADDRINUSE on Windows, macOS and Linux.">
     </picture>
   </a>
 </p>
